@@ -1,0 +1,138 @@
+:root {
+  --primary: #007bff;
+  --hover: #0056b3;
+  --danger: #dc3545;
+  --success: #28a745;
+  --light-border: #cccccc;
+  --light-bg: #f9f9f9;
+  --font-color: #333;
+}
+
+[data-theme="dark"] {
+  --primary: #3399ff;
+  --hover: #1a73e8;
+  --danger: #f87171;
+  --success: #34d399;
+  --light-border: #444;
+  --light-bg: #001f4f;
+  --font-color: #eee;
+}
+
+.create-question-container {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+  color: var(--font-color);
+}
+
+.gpt-label {
+  font-size: 1rem;
+  color: var(--primary);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.form-field label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-field input,
+.form-field select {
+  padding: 8px;
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid var(--light-border);
+  border-radius: 4px;
+  background: var(--light-bg);
+  color: var(--font-color);
+}
+
+.steps-section {
+  margin-top: 30px;
+}
+
+.step-card {
+  padding: 15px;
+  background: var(--light-bg);
+  border: 1px solid var(--light-border);
+  border-radius: 6px;
+  margin-bottom: 15px;
+  display: block; /* ensure block layout */
+}
+
+/* Container for each textarea with label */
+.textarea-container {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.textarea-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--font-color);
+}
+
+.textarea-container textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 1rem;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--light-border);
+  background: var(--light-bg);
+  color: var(--font-color);
+  resize: vertical;
+  min-height: 80px;
+}
+
+.add-step-btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-step-btn:hover {
+  background-color: var(--hover);
+}
+
+.submit-btn {
+  background-color: var(--success);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  background-color: #00aa36;
+  cursor: not-allowed;
+}
+
+.status-message {
+  margin-top: 20px;
+  font-weight: bold;
+}
